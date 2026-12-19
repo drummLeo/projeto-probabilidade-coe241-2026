@@ -669,7 +669,7 @@ P("[REVISAR: descreva com suas palavras como você usou a IA; o texto abaixo é 
   "testes de razão de verossimilhança. Todas as escolhas (clientes e servidores analisados, priors e divisão "
   "treino/teste), os resultados numéricos e as interpretações foram conferidos pelo aluno, e todos os números do "
   "relatório são gerados diretamente pelo código a partir do arquivo de dados.", "revisar")
-P(f"<b>Código:</b> {LINK_CODIGO}", "revisar")
+P(f"<b>Código:</b> {LINK_CODIGO}")
 P("O repositório contém <i>analise.py</i> (todas as análises; uso: <i>python analise.py ndt_tests_corrigido.csv "
   "saida</i>), que gera as figuras, as tabelas completas em CSV e o arquivo resultados.json, e <i>relatorio.py</i>, "
   "que gera este PDF a partir desses resultados.")
