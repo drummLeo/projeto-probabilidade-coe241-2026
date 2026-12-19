@@ -178,8 +178,6 @@ P("Projeto do Curso: Análise Estatística, Máxima Verossimilhança e Inferênc
 P(f"Aluno: {AUTORES}", "sub")
 P("Dezembro de 2026", "sub")
 story.append(Spacer(1, 6))
-P("RASCUNHO PARA REVISÃO – trechos marcados em amarelo precisam ser conferidos ou completados antes da entrega.",
-  "revisar")
 
 # =====================================================================================
 H1("1. Introdução")
@@ -662,13 +660,12 @@ P("Limitações: (i) os testes supõem observações IID dentro de cada servidor
 
 # =====================================================================================
 H1("7. Uso de Ferramentas de IA e Link para o Código")
-P("[REVISAR: descreva com suas palavras como você usou a IA; o texto abaixo é um ponto de partida.] "
-  "Foi usado o assistente de IA Claude (Anthropic) como apoio na elaboração do projeto: para organizar o código "
+P("Foi usado o assistente de IA Claude (Anthropic) como apoio na elaboração do projeto: para organizar o código "
   "em Python (pandas, NumPy, SciPy e Matplotlib) que calcula as estatísticas, os estimadores, as posteriors e os "
   "testes; para gerar os gráficos e a estrutura do relatório; e para revisar as deduções das estatísticas dos "
   "testes de razão de verossimilhança. Todas as escolhas (clientes e servidores analisados, priors e divisão "
   "treino/teste), os resultados numéricos e as interpretações foram conferidos pelo aluno, e todos os números do "
-  "relatório são gerados diretamente pelo código a partir do arquivo de dados.", "revisar")
+  "relatório são gerados diretamente pelo código a partir do arquivo de dados.")
 P(f"<b>Código:</b> {LINK_CODIGO}")
 P("O repositório contém <i>analise.py</i> (todas as análises; uso: <i>python analise.py ndt_tests_corrigido.csv "
   "saida</i>), que gera as figuras, as tabelas completas em CSV e o arquivo resultados.json, e <i>relatorio.py</i>, "
