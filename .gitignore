@@ -1,0 +1,4 @@
+saida/
+*.csv
+*.pdf
+__pycache__/
